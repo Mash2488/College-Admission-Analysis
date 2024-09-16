@@ -11,7 +11,7 @@
 
 ## Scenario
 
-You are working with a firm that provides consulting services for institutions of higher learning. The team has gathered some data about a number of schools, and they are hoping you can identify some meaningful insights that could help them as they advise various colleges and universities this year.
+This was a real take-home technical assessment that has been given to data analysts during an interview process. The goal is to assess their ability to perform analysis on a provided dataset. The scenario given stated: "You are working with a firm that provides consulting services for institutions of higher learning. The team has gathered some data about a number of schools, and they are hoping you can identify some meaningful insights that could help them as they advise various colleges and universities this year."
 
 ## Task
 
