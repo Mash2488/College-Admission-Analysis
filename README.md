@@ -118,3 +118,22 @@ These are just ideas! Include visualizations you would like.
 
 ### Slide 13: Thank You
 - **Acknowledgment:** Thank your audience for their time, ask if there are any questions
+
+
+---
+
+## Grading Rubric (Out of 20 Points)
+
+| **Category**                      | **Description**                                                                                                                                              | **Points** |
+|------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------|------------|
+| **Exploratory Data Analysis (EDA)**| Clear and detailed exploration of the dataset, identifying key patterns, trends, and outliers. Includes at least 7 meaningful and well-designed visualizations. | 5          |
+| **Data Cleaning**                  | Thorough explanation of the data cleaning process, handling missing values, outliers, and irrelevant information effectively.                                   | 3          |
+| **Statistical Analysis**           | Insightful reporting on key statistics and metrics that help draw conclusions from the dataset.                                                                | 3          |
+| **Jupyter Notebook Organization**  | Notebook is well-structured with a balance of markdown explanations and clearly commented code. All deliverables are included.                                  | 3          |
+| **Presentation Quality**           | Engaging and clear 5-7 minute presentation that tells a story, uses visuals effectively, and communicates key findings clearly.                                 | 3          |
+| **Recommendations & Insights**     | Actionable insights and recommendations based on the analysis, with thoughtful explanations to support conclusions.                                             | 3          |
+
+---
+
+### Total: **/20**
+
