@@ -1,0 +1,76 @@
+{
+ "cells": [
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "d427de26-bc08-4f92-98ad-90d656c50188",
+   "metadata": {},
+   "outputs": [],
+   "source": [
+    "#Limitations\n",
+    "\n",
+    "#No institution size (enrollment, budget)\n",
+    "\n",
+    "#No demographics of the student body (race, income, first-gen status)\n",
+    "\n",
+    "#No info on academic programs or majors\n",
+    "\n",
+    "#All percentages (e.g. top 10%) are self-reported by colleges\n",
+    "\n",
+    "#Tuition/cost data may not reflect financial aid or actual cost to student\n",
+    "\n",
+    "#No data on post-graduate outcomes (employment, earnings, debt, etc.)"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "4e1518bb-7606-4f7c-a0e1-4c531cade77c",
+   "metadata": {},
+   "outputs": [],
+   "source": [
+    "#Private schools have higher average graduation rates\n",
+    "\n",
+    "#Public schools are more cost-effective, especially in-state\n",
+    "\n",
+    "#Public institutions dominate among low-cost, high-performing schools\n",
+    "\n",
+    "#Private schools are more tied to student selectivity and faculty credentials\n",
+    "\n"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "ae7bbd66-a5b8-48bf-bf96-fc9979d1421e",
+   "metadata": {},
+   "outputs": [],
+   "source": [
+    "#Schools with lower costs and solid outcomes could position themselves more competitively if they emphasize value.\n",
+    "\n",
+    "#Graduation rate is moderately correlated with student quality and investment—but private schools rely on that link more than public ones."
+   ]
+  }
+ ],
+ "metadata": {
+  "kernelspec": {
+   "display_name": "Python 3 (ipykernel)",
+   "language": "python",
+   "name": "python3"
+  },
+  "language_info": {
+   "codemirror_mode": {
+    "name": "ipython",
+    "version": 3
+   },
+   "file_extension": ".py",
+   "mimetype": "text/x-python",
+   "name": "python",
+   "nbconvert_exporter": "python",
+   "pygments_lexer": "ipython3",
+   "version": "3.12.7"
+  }
+ },
+ "nbformat": 4,
+ "nbformat_minor": 5
+}
