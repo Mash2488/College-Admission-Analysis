@@ -840,6 +840,7 @@
     }
    ],
    "source": [
+    "# Checking median of column room\n",
     "college['room'].median()\n"
    ]
   },
@@ -861,6 +862,7 @@
     }
    ],
    "source": [
+    "# Checking mean of column room\n",
     "college['room'].mean()"
    ]
   },
@@ -949,6 +951,7 @@
     }
    ],
    "source": [
+    "# Imputing missing data in column room with median\n",
     "college['room'] = college['room'].fillna(college['room'].median())\n",
     "college['room'].head(10)"
    ]
@@ -971,6 +974,7 @@
     }
    ],
    "source": [
+    "# checking median of column board\n",
     "college['board'].median()"
    ]
   },
@@ -992,6 +996,7 @@
     }
    ],
    "source": [
+    "# checking mean of column of board\n",
     "college['board'].mean()"
    ]
   },
@@ -1013,6 +1018,7 @@
     }
    ],
    "source": [
+    "# Visualizing the distribution of board costs\n",
     "plt.figure(figsize = (8,2))\n",
     "sns.boxplot(data = college,\n",
     "           x = 'board');\n",
@@ -1077,6 +1083,7 @@
     }
    ],
    "source": [
+    "# Imputing missing values with the median in column board\n",
     "college['board'] = college['board'].fillna(college['board'].median())\n",
     "college['board'].head(10)\n"
    ]
@@ -1099,6 +1106,7 @@
     }
    ],
    "source": [
+    "# Checking code\n",
     "college['board'].isna().sum()"
    ]
   },
@@ -1130,6 +1138,7 @@
     }
    ],
    "source": [
+    "# Checking code\n",
     "college['board'].head(10)"
    ]
   },
@@ -1161,6 +1170,7 @@
     }
    ],
    "source": [
+    "# Converted weird strings to nubers in column board to NaN then filled with median. \n",
     "college['board'] = pd.to_numeric(college['board'], errors='coerce')\n",
     "college['board'] = college['board'].fillna(college['board'].median())\n",
     "college['board'].head(10)"
@@ -1230,6 +1240,7 @@
     }
    ],
    "source": [
+    "#Checking code\n",
     "college.loc[7:9, ['College Name', 'board']]"
    ]
   },
@@ -1254,6 +1265,7 @@
     }
    ],
    "source": [
+    "#Checking code\n",
     "college.loc[7:9, 'board'].isna()"
    ]
   },
@@ -1275,6 +1287,7 @@
     }
    ],
    "source": [
+    "#Changed data type to impute median\n",
     "college['# PT undergrad'] = college['# PT undergrad'].astype(float)\n",
     "college['# PT undergrad'].dtype\n"
    ]
@@ -1286,7 +1299,10 @@
    "metadata": {},
    "outputs": [],
    "source": [
-    "for col in numeric_cols_with_nulls:\n",
+    "#Looping through numeric columns and filling NaN with the median and converting to floats first if needed to avoid error.\n",
+    "#This only worked for the last column. \n",
+    "\n",
+    "#or col in numeric_cols_with_nulls:\n",
     "    median_val = college[col].median()\n",
     "    \n",
     "# If the column is Int64 but the median has a decimal, convert to float\n",
@@ -1338,6 +1354,7 @@
     }
    ],
    "source": [
+    "#Checking\n",
     "college.info()"
    ]
   },
@@ -1379,16 +1396,19 @@
     }
    ],
    "source": [
+    "#Checking\n",
     "college.isna().sum()"
    ]
   },
   {
    "cell_type": "code",
-   "execution_count": 196,
+   "execution_count": 223,
    "id": "fb705baf-d043-435e-85bf-d7317d3df227",
    "metadata": {},
    "outputs": [],
    "source": [
+    "#Looping through numeric columns and filling NaN with the median and converting to floats first if needed to avoid error.\n",
+    "\n",
     "numeric_cols = college.select_dtypes(include=[np.number]).columns\n",
     "numeric_cols_with_nulls = [col for col in numeric_cols if college[col].isna().any()]\n",
     "\n",
@@ -1502,6 +1522,7 @@
     }
    ],
    "source": [
+    "#Checking\n",
     "college.info()"
    ]
   },
@@ -1543,6 +1564,7 @@
     }
    ],
    "source": [
+    "#Checking\n",
     "college.isna().sum()"
    ]
   },
@@ -1553,6 +1575,7 @@
    "metadata": {},
    "outputs": [],
    "source": [
+    "#Update csv\n",
     "college.to_csv('universities_cleaned.csv', index=False)"
    ]
   },
