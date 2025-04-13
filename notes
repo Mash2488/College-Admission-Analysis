@@ -50,6 +50,46 @@
     "\n",
     "#Graduation rate is moderately correlated with student quality and investment—but private schools rely on that link more than public ones."
    ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "98ce2189-86cf-49f5-a721-9d6dd8c06450",
+   "metadata": {},
+   "outputs": [],
+   "source": [
+    "# Public schools challenege the stereotype that private schools are more selective\n",
+    "# Although both have similar admit rates, public schools are more successful with following through."
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "2771ba82-304d-4790-8020-701c2e8b887c",
+   "metadata": {},
+   "outputs": [],
+   "source": [
+    "# T-test confirms that public and private school graduation rates differ significantly. Private schools have higher raw graduation rates. "
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "c74e4777-ecbc-4628-b246-a7d5d5d4f0fa",
+   "metadata": {},
+   "outputs": [],
+   "source": [
+    "# Public schools should highlight their return on investment\n",
+    "\n",
+    "#Some schools with near-perfect graduation rates had low yield and low academic selectivity, \n",
+    "#while others had elite outcomes driven by high-caliber incoming students.\n",
+    "#Colleges should pair graduation rates with yield rate, acceptance rate, and student profile quality \n",
+    "#to give a clearer picture of institutional effectiveness.\n",
+    "\n",
+    "#Private institutions should focus on yield rates\n",
+    "\n",
+    "#East coast showed strong graduation rates across multiple states often with fair costs"
+   ]
   }
  ],
  "metadata": {
