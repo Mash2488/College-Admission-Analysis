@@ -1,94 +1,73 @@
 {
  "cells": [
   {
-   "cell_type": "code",
-   "execution_count": null,
-   "id": "d427de26-bc08-4f92-98ad-90d656c50188",
+   "cell_type": "markdown",
+   "id": "5c245aa8-6010-4bee-b6ce-48392d81f31a",
    "metadata": {},
-   "outputs": [],
    "source": [
-    "#Limitations\n",
+    "# Limitations\n",
     "\n",
-    "#No institution size (enrollment, budget)\n",
+    "* ### No institution size (enrollment, budget)\n",
     "\n",
-    "#No demographics of the student body (race, income, first-gen status)\n",
+    "* ### No demographics of the student body (race, income, first-gen status)\n",
     "\n",
-    "#No info on academic programs or majors\n",
+    "* #### No info on academic programs or majors\n",
     "\n",
-    "#All percentages (e.g. top 10%) are self-reported by colleges\n",
+    "* ### All percentages (e.g. top 10%) are self-reported by colleges\n",
     "\n",
-    "#Tuition/cost data may not reflect financial aid or actual cost to student\n",
+    "* ### Tuition/cost data may not reflect financial aid or actual cost to student\n",
     "\n",
-    "#No data on post-graduate outcomes (employment, earnings, debt, etc.)"
+    "* ### No data on post-graduate outcomes (employment, earnings, debt, etc.)"
    ]
   },
   {
-   "cell_type": "code",
-   "execution_count": null,
-   "id": "4e1518bb-7606-4f7c-a0e1-4c531cade77c",
+   "cell_type": "markdown",
+   "id": "e3b56c81-3aee-4eeb-af5d-602b503f1724",
    "metadata": {},
-   "outputs": [],
    "source": [
-    "#Private schools have higher average graduation rates\n",
+    "# Notes\n",
+    "* ### Private schools have higher average graduation rates\n",
     "\n",
-    "#Public schools are more cost-effective, especially in-state\n",
+    "* ### Public schools are more cost-effective, especially in-state\n",
     "\n",
-    "#Public institutions dominate among low-cost, high-performing schools\n",
+    "* ### Public institutions dominate among low-cost, high-performing schools\n",
     "\n",
-    "#Private schools are more tied to student selectivity and faculty credentials\n",
-    "\n"
+    "* ### Private schools are more tied to student selectivity and faculty credentials\n",
+    "\n",
+    "* ### Schools with lower costs and solid outcomes could position themselves more competitively if they emphasize value\n",
+    "\n",
+    "* ### Graduation rate is moderately correlated with student quality and investment—but private schools rely on that link more than public ones\n",
+    "\n",
+    "* ### Public schools challenege the stereotype that private schools are more selective.\n",
+    "* ### Although both have similar admit rates, public schools are more successful with following through.\n",
+    "\n",
+    "* ### On average private schools maintain a student to faculty ratio that is 30% lower than public schools.\n",
+    "\n",
+    "* ### High graduation rates dont always correlate with high selectivity or yield. "
    ]
   },
   {
-   "cell_type": "code",
-   "execution_count": null,
-   "id": "ae7bbd66-a5b8-48bf-bf96-fc9979d1421e",
+   "cell_type": "markdown",
+   "id": "f1a655cc-7444-4d5a-bebf-8a823831964a",
    "metadata": {},
-   "outputs": [],
    "source": [
-    "#Schools with lower costs and solid outcomes could position themselves more competitively if they emphasize value.\n",
-    "\n",
-    "#Graduation rate is moderately correlated with student quality and investment—but private schools rely on that link more than public ones."
+    "# T-Test\n",
+    "### T-test confirms that public and private school graduation rates differ significantly. Private schools have higher raw graduation rates. "
    ]
   },
   {
-   "cell_type": "code",
-   "execution_count": null,
-   "id": "98ce2189-86cf-49f5-a721-9d6dd8c06450",
+   "cell_type": "markdown",
+   "id": "86a8812f-994b-4770-8539-9326dbee2f37",
    "metadata": {},
-   "outputs": [],
    "source": [
-    "# Public schools challenege the stereotype that private schools are more selective\n",
-    "# Although both have similar admit rates, public schools are more successful with following through."
-   ]
-  },
-  {
-   "cell_type": "code",
-   "execution_count": null,
-   "id": "2771ba82-304d-4790-8020-701c2e8b887c",
-   "metadata": {},
-   "outputs": [],
-   "source": [
-    "# T-test confirms that public and private school graduation rates differ significantly. Private schools have higher raw graduation rates. "
-   ]
-  },
-  {
-   "cell_type": "code",
-   "execution_count": null,
-   "id": "c74e4777-ecbc-4628-b246-a7d5d5d4f0fa",
-   "metadata": {},
-   "outputs": [],
-   "source": [
-    "# Public schools should highlight their return on investment\n",
+    "# Final Thoughts\n",
+    "* ### Public schools should highlight their return on investment\n",
     "\n",
-    "#Some schools with near-perfect graduation rates had low yield and low academic selectivity, \n",
-    "#while others had elite outcomes driven by high-caliber incoming students.\n",
-    "#Colleges should pair graduation rates with yield rate, acceptance rate, and student profile quality \n",
-    "#to give a clearer picture of institutional effectiveness.\n",
+    "* ### Some schools with near-perfect graduation rates had low yield and low academic selectivity, while others had elite outcomes driven by high-caliber incoming students. Colleges should pair graduation rates with yield rate, acceptance rate, and student profile quality to give a clearer picture of institutional effectiveness.\n",
     "\n",
-    "#Private institutions should focus on yield rates\n",
+    "* ### Private institutions should focus on yield rates\n",
     "\n",
-    "#East coast showed strong graduation rates across multiple states often with fair costs"
+    "* ### East coast showed strong graduation rates across multiple states often with fair costs"
    ]
   }
  ],
