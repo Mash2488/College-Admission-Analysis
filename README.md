@@ -34,13 +34,41 @@ The dataset includes information such as:
 - Public schools challenge the stereotype that private schools are more selective  
 - Although both have similar admit rates, public schools are more successful with following through  
 - On average, private schools maintain a student-to-faculty ratio that is 30% lower than public schools  
-- High graduation rates don’t always correlate with high selectivity or yield  
+- High graduation rates don’t always correlate with high selectivity or yield
+
+---
+
+# T-Test
+- T-test confirms that public and private school graduation rates differ significantly. Private schools have higher raw graduation rates. 
+
+---
+
+# Limitations
+
+- School type imbalance: Private schools made up ~64% of the dataset, potentially influencing overall trends
+
+- Comparisons were grouped by type to reduce bias, but unequal group sizes remain a factor
+
+- Findings reflect correlations, not causation—institutional context and external factors weren’t included
+
+- No institution size (enrollment, budget)
+
+- No demographics of the student body (race, income, first-gen status)
+
+- No info on academic programs or majors
+
+- All percentages (e.g. top 10%) are self-reported by colleges
+
+- Tuition/cost data may not reflect financial aid or actual cost to student
+
+- No data on post-graduate outcomes (employment, earnings, debt, etc.)
 
 ---
 
 # Final Thoughts  
 - Public schools should highlight their return on investment  
-- Some schools with near-perfect graduation rates had low yield and low academic selectivity, while others had elite outcomes driven by high-caliber incoming students. Colleges should pair graduation rates with yield rate, acceptance rate, and student profile quality to give a clearer picture of institutional effectiveness.  
+- Some schools with near-perfect graduation rates had low yield and low academic selectivity, while others had elite outcomes driven by high-caliber incoming students. 
+- Colleges should pair graduation rates with yield rate, acceptance rate, and student profile quality to give a clearer picture of institutional effectiveness.  
 - Private institutions should focus on yield rates  
 - East coast showed strong graduation rates across multiple states often with fair costs  
 
